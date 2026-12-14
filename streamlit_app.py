@@ -22,7 +22,7 @@ TOOLS = {
     5: "Information Gap 工作單生成器",
     6: "聲調與鼻韻母辨音備課助手",
 }
-HUB_URL = "https://trinhlananh131103.github.io/tcfl-onetext/"  # GitHub Pages 首頁
+HUB_URL = "https://briannguyen291.github.io/tcfl-onetext/"  # GitHub Pages 首頁
 UNKNOWN = 99
 COVERAGE = 0.95
 MAX_WORD_LEN = 8

@@ -1,4 +1,4 @@
-const STREAMLIT_URL = "https://tcfl-onetext.streamlit.app"; // 部署 Streamlit 後改成實際網址
+const STREAMLIT_URL = "https://tcfl-onetext.streamlit.app"; 
 const PAGE = document.body.dataset.page || "home";
 const ST = { text: "", target: 3 };
 const SAMPLE = "週末晚上，我跟室友一起去夜市。夜市裡人很多，也很熱鬧。我們一到夜市就去買珍珠奶茶，一杯五十塊，有點貴。老闆很親切，還送我們兩張折價券。後來我們看到一家賣衣服的店，室友想買一件外套，可是她猶豫了很久，因為顏色太多了。最後她用三百塊買了一件藍色的。回家的時候，我們雖然很累，但是覺得很開心。";
