@@ -192,6 +192,7 @@
   .tonegrid .h { background: transparent; font-family: var(--mono); color: var(--muted); font-size: 0.74rem; display: grid; place-items: center; min-height: 0; }
   .tonegrid .sandhi { outline: 2px solid var(--accent); outline-offset: -2px; }
   .tonegrid span { display: inline-block; margin: 1px 3px; cursor: pointer; }
+  @media (max-width: 560px) { .tonegrid { grid-template-columns: 34px repeat(5, minmax(0, 1fr)); font-size: 0.78rem; gap: 3px; } .tonegrid > div { padding: 4px 3px; } .tonegrid span { margin: 1px; } .crumb .btn { margin-left: 0 !important; } }
 
   /* 7 chars */
   .ctiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 8px; }

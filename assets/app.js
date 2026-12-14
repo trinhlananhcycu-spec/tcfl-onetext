@@ -346,10 +346,10 @@ function tool5(ctl, out) {
 function tool6(ctl, out) {
   let score = { ok: 0, all: 0 };
   ctl.innerHTML = `<div><label for="fam">練習重點</label><select id="fam"><option value="all">全部鼻韻母</option>${NASAL.map(([a, b]) => `<option>${a}/${b}</option>`).join("")}</select></div>
-    <p class="small muted" style="margin:0">最小對比詞＝只差 -n／-ng、聲調相同、且不超過學生程度 +1 級的 TBCL 詞。按 ▶ 由電腦唸其中一個，學生選聽到的是哪一個。</p>
-    <div class="stack" style="gap:6px"><span class="lab">課文中的鼻韻母字</span><div class="tw"><table id="nt"></table></div></div>`;
+    <p class="small muted" style="margin:0">最小對比詞＝只差 -n／-ng、聲調相同、且不超過學生程度 +1 級的 TBCL 詞。按 ▶ 由電腦唸其中一個，學生選聽到的是哪一個。</p>`;
   out.innerHTML = `<div class="panel stack"><div class="out-head"><h2>聽辨挑戰</h2><span class="score" id="sc">0 / 0</span></div><div class="pairs" id="pairs"></div></div>
-    <div class="panel stack"><div class="out-head"><h2>雙音節聲調表</h2><span class="muted small">框起來的是要變調的組合・點詞可聽</span></div><div class="tw"><div class="tonegrid" id="tg" style="min-width:520px"></div></div></div>`;
+    <div class="panel stack"><div class="out-head"><h2>雙音節聲調表</h2><span class="muted small">框起來的是要變調的組合・點詞可聽</span></div><div class="tonegrid" id="tg"></div></div>
+    <div class="panel stack"><h2>課文中的鼻韻母字</h2><div class="tw"><table id="nt"></table></div></div>`;
   const run = () => {
     const rows = nasalRows($("#fam").value), pairs = [], seen = new Set();
     rows.forEach(r => { if (r.mate && !seen.has(r.v.w + r.mate[0])) { seen.add(r.v.w + r.mate[0]); pairs.push([{ w: r.v.w, py: r.v.e[2] }, { w: r.mate[0], py: r.mate[2] }, r.na.fam]); } });
