@@ -359,6 +359,7 @@ def main():
     words, chars, _grammar, syllables, by_key = load_data()
     tool, level, text = read_params()
     with st.sidebar:
+        st.link_button("← 回網頁版首頁", HUB_URL, width="stretch")
         st.markdown("### 一文成課 · Python 版")
         st.caption("依國家教育研究院 TBCL 標準")
         choice = st.radio("工具", list(TOOLS), index=list(TOOLS).index(tool), format_func=lambda k: f"{k}. {TOOLS[k]}")
@@ -366,7 +367,6 @@ def main():
         body = st.text_area("本課課文", text or SAMPLE, height=260)
         if not text and body == SAMPLE:
             st.caption("目前為示例課文，可直接改成你的課文。")
-        st.link_button("← 回網頁版首頁", HUB_URL)
     st.title(f"{choice}. {TOOLS[choice]}")
     if choice == 4:
         tool_level(body, target, words, chars)
